@@ -1,4 +1,5 @@
 # Electricity bill calculator
+
 units = float(input("Enter electricity units: "))
 fixed_charge = 50
 
